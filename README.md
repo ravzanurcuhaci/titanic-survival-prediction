@@ -3,8 +3,7 @@
 Bu proje, Titanic faciasında yolcuların **hayatta kalıp kalmayacağını tahmin etmek**
 amacıyla geliştirilmiş bir **Makine Öğrenmesi (Machine Learning)** çalışmasıdır.
 
-Proje, temel veri analizi, veri temizleme ve sınıflandırma modeli eğitme adımlarını
-içermektedir. Yapay zekâya yeni başlayanlar için örnek bir başlangıç projesidir.
+Proje, temel veri analizi, veri temizleme ,sınıflandırma modeli eğitme adımlarını ve farklı makine öğrenmesi modelleriyle karşılaştırma adımları uygulanmıştır. Yapay zekâya yeni başlayanlar için örnek bir başlangıç projesidir.
 
 ---
 
@@ -16,8 +15,6 @@ içermektedir. Yapay zekâya yeni başlayanlar için örnek bir başlangıç pro
 - **Hedef Değişken:** `Survived`
   - `0` → Hayatta kalmadı
   - `1` → Hayatta kaldı
-
-> Not: Bu projede sadece `train.csv` dosyası kullanılmıştır.
 
 ---
 
@@ -37,17 +34,20 @@ Projede aşağıdaki veri temizleme ve dönüştürme işlemleri yapılmıştır
 
 ## 🧠 Kullanılan Model
 
-- **Algoritma:** Logistic Regression
+- **Algoritma:** Logistic Regression, Decision Tree (Karar Ağacı), Random Forest
 - **Kütüphane:** `scikit-learn`
 - **Veri Bölme:** Train / Test Split
 
 ---
 
 ## 📈 Model Başarımı
+| Model               | Accuracy |
+| ------------------- | -------- |
+| Logistic Regression | %79      |
+| Decision Tree       | %79      |
+| Random Forest       | %82      |
 
-- **Accuracy (Doğruluk):** %79
-
-Bu sonuç, temel bir model ve minimal feature engineering ile elde edilmiştir.
+📌 En yüksek doğruluk Random Forest modeli ile elde edilmiştir.
 
 ---
 
@@ -57,6 +57,7 @@ Bu sonuç, temel bir model ve minimal feature engineering ile elde edilmiştir.
 - Google Colab
 - Pandas
 - Scikit-learn
+- Matplotlib
 
 ---
 
@@ -65,3 +66,9 @@ Bu sonuç, temel bir model ve minimal feature engineering ile elde edilmiştir.
 1. Projeyi klonlayın:
    ```bash
    git clone https://github.com/ravzanurchuhaci/titanic-survival-prediction.git
+
+🎯 Projenin Amacı
+
+-Makine öğrenmesinin temel çalışma mantığını öğrenmek
+-Veri temizleme ve model eğitme sürecini deneyimlemek
+-Farklı modellerin performanslarını karşılaştırmak amaçlanmıştır.
